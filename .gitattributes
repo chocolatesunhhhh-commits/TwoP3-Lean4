@@ -1,0 +1,2 @@
+# Keep release files reproducible across Windows, Linux and macOS.
+* text=auto eol=lf

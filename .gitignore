@@ -1,0 +1,24 @@
+# Lean / Lake dependencies and generated build products
+.lake/
+lake-packages/
+build_logs/
+*.olean
+*.ilean
+*.trace
+
+# Locally generated verification reports
+/validation.txt
+/build_modules.json
+/final_axioms.log
+/closed_theorems_axioms.log
+
+# Python and editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+Thumbs.db

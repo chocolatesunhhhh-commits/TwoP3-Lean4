@@ -1,0 +1,30 @@
+Packaging checks for the TwoP3 Lean 4 repository
+Date: 2026-12-22
+
+PASS 144/144 upstream release-manifest entries match the uploaded files.
+PASS 137/137 upstream validation-report source/configuration hashes match.
+PASS 132/132 Lean source files differ only by uniform identifier renaming.
+PASS 132 local modules and 250 local imports: no missing imports or cycles.
+PASS Lake package name and library targets are consistent.
+PASS Lean 4.19.0 and all 9 dependency records are unchanged.
+PASS Three Python scripts parse successfully.
+PASS The cache helper preserves the original selection of 11 Mathlib imports.
+PASS Exactly one permitted external SPGT axiom; no proof placeholders,
+     native_decide, unsafe declarations, or additional mathematical axioms.
+PASS 43 theorem dependency audit commands remain in the audit source.
+PASS The AI-use statement is unchanged.
+PASS No former journal abbreviation remains in repository names or text.
+PASS Browser upload partitions cover the 131 module files: 1 + 80 + 50.
+PASS New release-manifest hashes match all other 145 repository files.
+PASS ZIP integrity and all 146 extracted-file byte comparisons.
+
+The first browser upload contains the other 15 repository files, including
+3 scripts. The module folder is then completed by 1 created file and two
+uploads of 80 and 50 files. Every upload remains below the 100-file limit.
+
+LEAN BUILD STATUS FOR THIS RENAMED PACKAGE: NOT RUN.
+Lean and Lake were not installed in the packaging environment. The checks
+above are source, configuration and packaging checks, not a new kernel build.
+The supplied upstream records report 132 successful module builds and
+43 successful theorem dependency audits. See VERIFICATION.md for provenance
+and README.md for reproduction commands using the new names.
